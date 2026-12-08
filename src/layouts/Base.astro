@@ -4,6 +4,7 @@ import '../styles/global.css';
 import EnTete from '../components/EnTete.astro';
 import PiedDePage from '../components/PiedDePage.astro';
 import PlanDuSite from '../components/PlanDuSite.astro';
+import Analytics from '@vercel/analytics/astro';
 import { site } from '../data/site';
 
 interface Props {
@@ -29,6 +30,7 @@ const version = process.env.VERCEL_GIT_COMMIT_SHA;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="Pp8bT_IR8YIrKj1anHm5yvtlWE-0TSyXHrgpNM1NVC8" />
+    <Analytics />
     <Font cssVariable="--font-alegreya-sans" preload={[{ weight: 400, style: 'normal' }]} />
     <Font cssVariable="--font-alegreya" preload={[{ weight: 500, style: 'normal' }]} />
     <title>{titreDoc}</title>
