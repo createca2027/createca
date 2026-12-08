@@ -6,6 +6,7 @@ import { lirePage } from '../lib/markdown';
 import { figureHtml, groupeHtml } from '../lib/figure';
 import { site } from '../data/site';
 import atelierRicaud from '../assets/photos/ricaud/atelier-ricaud.jpg';
+import portraitCaroline from '../assets/photos/caroline-goinaud.jpg';
 import leVivant from '../assets/photos/ricaud/le-vivant.jpg';
 import lAnge from '../assets/photos/ricaud/l-ange.jpg';
 import leGisant from '../assets/photos/ricaud/le-gisant.jpg';
@@ -22,6 +23,7 @@ import museeSalle from '../assets/photos/ricaud/musee-salle.jpg';
 
 const figures = {
   'portrait-jlr': await figureHtml(atelierRicaud, { alt: 'Le sculpteur debout dans son atelier, entouré de sculptures et d’outils', legende: 'À l’atelier', largeur: 480, incline: 1.6, ruban: true }),
+  'portrait-caroline': await figureHtml(portraitCaroline, { alt: '', largeur: 300, incline: 0 }),
   trilogie: await groupeHtml([
     { src: leVivant, alt: 'Le Vivant, sculpture monumentale de la trilogie', legende: 'Le Vivant', incline: -2 },
     { src: lAnge, alt: 'L’Ange, sculpture monumentale de la trilogie', legende: 'L’Ange', incline: 1.2 },
