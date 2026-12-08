@@ -7,6 +7,7 @@ import { figureHtml, groupeHtml } from '../lib/figure';
 import { site } from '../data/site';
 import atelierRicaud from '../assets/photos/ricaud/atelier-ricaud.jpg';
 import portraitCaroline from '../assets/photos/caroline-goinaud.jpg';
+import portraitCarolineGrosPlan from '../assets/photos/caroline-goinaud-gros-plan.jpg';
 import leVivant from '../assets/photos/ricaud/le-vivant.jpg';
 import lAnge from '../assets/photos/ricaud/l-ange.jpg';
 import leGisant from '../assets/photos/ricaud/le-gisant.jpg';
@@ -22,7 +23,7 @@ import dedicace from '../assets/photos/ricaud/dedicace.jpg';
 import museeSalle from '../assets/photos/ricaud/musee-salle.jpg';
 
 const portraitCarolineHtml = await figureHtml(portraitCaroline, { alt: '', largeur: 300, incline: 0, classe: '' });
-const grosPlanCarolineHtml = '<figure class="tirage" style="--incline:0deg"><img src="https://lh3.googleusercontent.com/a/ACg8ocLzpwodYVctwENlr39lOqg5jX81NWUbTLf6g3w69QAHTWPyBKBk=s360-c-no" width="180" height="180" alt="" loading="lazy" decoding="async"></figure>';
+const grosPlanCarolineHtml = await figureHtml(portraitCarolineGrosPlan, { alt: '', largeur: 640, incline: 0, classe: '' });
 
 const figures = {
   'portrait-jlr': await figureHtml(atelierRicaud, { alt: 'Le sculpteur debout dans son atelier, entouré de sculptures et d’outils', legende: 'À l’atelier', largeur: 480, incline: 1.6, ruban: true }),
