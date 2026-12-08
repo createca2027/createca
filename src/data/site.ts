@@ -18,7 +18,7 @@ export const site = {
   facebook: 'https://www.facebook.com/createca33',
   plaquette: '/documents/plaquette-createca.pdf',
   qualiopi: { numero: '25-07-981', pdf: '/documents/certificat-qualiopi.pdf', categorie: 'actions de formation', organisme: 'DEKRA Certification', validite: '9 septembre 2028' },
-  legal: { siret: '480 178 359 00018', naf: '9499Z', activite: '72 33 07385 33' },
+  legal: { siret: '480 178 359 00026', naf: '9499Z', activite: '72 33 07385 33' },
   musee: {
     nom: 'Musée Jean-Louis Ricaud',
     url: 'https://www.museejlricaud.com/',
