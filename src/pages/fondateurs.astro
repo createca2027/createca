@@ -26,7 +26,7 @@ const grosPlanCarolineHtml = '<figure class="tirage" style="--incline:0deg"><img
 
 const figures = {
   'portrait-jlr': await figureHtml(atelierRicaud, { alt: 'Le sculpteur debout dans son atelier, entouré de sculptures et d’outils', legende: 'À l’atelier', largeur: 480, incline: 1.6, ruban: true }),
-  'portraits-caroline': `<div class="groupe-tirages">${grosPlanCarolineHtml}${portraitCarolineHtml}</div>`,
+  'portraits-caroline': `<div class="groupe-tirages">${portraitCarolineHtml}${grosPlanCarolineHtml}</div>`,
   trilogie: await groupeHtml([
     { src: leVivant, alt: 'Le Vivant, sculpture monumentale de la trilogie', legende: 'Le Vivant', incline: -2 },
     { src: lAnge, alt: 'L’Ange, sculpture monumentale de la trilogie', legende: 'L’Ange', incline: 1.2 },
