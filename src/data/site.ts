@@ -4,7 +4,7 @@
 export const site = {
   nom: 'Createca',
   nomLong: 'Centre de recherche et d’études en art-thérapie, expression et communication artistiques',
-  devise: "Createca, un centre d'art-thérapie appliquée et de formation certifiée.",
+  devise: 'Createca, un lien de culture et de thérapie.',
   depuis: 2004,
   url: 'https://createca.vercel.app',
   email: 'createca@free.fr',
