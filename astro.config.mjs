@@ -20,7 +20,11 @@ const alegreyaSans = (graisse, style) => ({
 export default defineConfig({
   site: process.env.SITE_URL ?? 'https://createca.vercel.app',
   trailingSlash: 'always',
-  adapter: vercel(),
+  adapter: vercel({
+    webAnalytics: {
+      enabled: true,
+    },
+  }),
   // CSS (≈ 10 Ko) intégré au HTML : aucune feuille bloquante à télécharger avant le premier rendu
   build: { inlineStylesheets: 'always' },
   fonts: [
