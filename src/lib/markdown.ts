@@ -44,6 +44,6 @@ export function lirePage(nom: string, figures: Record<string, string> = {}): Pag
       },
     },
   });
-  const html = marked.parse(corps, { async: false }) as string;
+  const html = (marked.parse(corps, { async: false }) as string).replace(/<p>\s*(<div class="groupe-tirages">[\s\S]*?<\/div>)\s*<\/p>/g, '$1');
   return { title: meta.title ?? nom, description: meta.description ?? '', html, titres };
 }
