@@ -34,7 +34,7 @@ Pour en savoir plus sur ses œuvres et son parcours, rendez-vous sur le site du 
 
 ## Caroline Goinaud {#caroline-goinaud}
 
-<!-- img: portrait-caroline -->
+<!-- img: portraits-caroline -->
 
 Historienne de l’art, titulaire d’une maîtrise délivrée par l’Université de Bordeaux III, elle a enseigné cette discipline à l’École d’Art Appliqué de Bordeaux.
 

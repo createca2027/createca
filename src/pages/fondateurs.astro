@@ -21,9 +21,12 @@ import relief3 from '../assets/photos/ricaud/relief-3.png';
 import dedicace from '../assets/photos/ricaud/dedicace.jpg';
 import museeSalle from '../assets/photos/ricaud/musee-salle.jpg';
 
+const portraitCarolineHtml = await figureHtml(portraitCaroline, { alt: '', largeur: 300, incline: 0, classe: '' });
+const grosPlanCarolineHtml = '<figure class="tirage" style="--incline:0deg"><img src="https://lh3.googleusercontent.com/a/ACg8ocLzpwodYVctwENlr39lOqg5jX81NWUbTLf6g3w69QAHTWPyBKBk=s360-c-no" width="360" height="360" alt="" loading="lazy" decoding="async"></figure>';
+
 const figures = {
   'portrait-jlr': await figureHtml(atelierRicaud, { alt: 'Le sculpteur debout dans son atelier, entouré de sculptures et d’outils', legende: 'À l’atelier', largeur: 480, incline: 1.6, ruban: true }),
-  'portrait-caroline': await figureHtml(portraitCaroline, { alt: '', largeur: 300, incline: 0 }),
+  'portraits-caroline': `<div class="groupe-tirages">${portraitCarolineHtml}${grosPlanCarolineHtml}</div>`,
   trilogie: await groupeHtml([
     { src: leVivant, alt: 'Le Vivant, sculpture monumentale de la trilogie', legende: 'Le Vivant', incline: -2 },
     { src: lAnge, alt: 'L’Ange, sculpture monumentale de la trilogie', legende: 'L’Ange', incline: 1.2 },
