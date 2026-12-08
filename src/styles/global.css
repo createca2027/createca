@@ -191,7 +191,7 @@ dialog.plan::backdrop { background: color-mix(in srgb, var(--color-encre) 35%, t
 .prose-createca .groupe-tirages { flex-wrap: nowrap; gap: 1.5rem; }
 .prose-createca .groupe-tirages > .tirage { flex: 0 1 auto; max-width: none; margin: 0; }
 .prose-createca .groupe-tirages > .tirage:first-child { width: 11rem; }
-.prose-createca .groupe-tirages > .tirage:last-child { width: 18rem; }
+.prose-createca .groupe-tirages > .tirage:last-child { width: 12rem; }
 @media (max-width: 40rem) {
   .prose-createca .groupe-tirages { flex-wrap: wrap; }
 }
