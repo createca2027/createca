@@ -11,7 +11,7 @@ Il a pour objet de **former des intervenants en arts-plastiques dans un processu
 
 Il est le résultat de réflexions et de recherches pratiques continues. Son champ d’investigation concerne les arts-plastiques et la communication artistique dans un objectif de soin.
 
-Createca est un centre d’art-thérapie en activité, ce qui permet une **mise en situation pratique de l’élève art-thérapeute** dans des conditions réelles de travail. Toute la formation est **en présentiel**.
+Forte de **22 ans d’expérience**, la formation Createca associe la rencontre de patients au sein de notre centre d’art-thérapie à des apports théoriques et des temps d’élaboration. Les élèves art-thérapeutes peuvent ainsi mettre leur expérience en perspective et construire leur pratique dans des conditions réelles. Toute la formation est **en présentiel**.
 
 Nous offrons donc une **formation qualifiante** qui vise à enseigner les techniques et connaissances propres à rendre l’élève art-thérapeute opérationnel dans le métier d’art-thérapeute.
 
