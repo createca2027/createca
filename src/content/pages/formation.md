@@ -13,7 +13,7 @@ Il est le résultat de réflexions et de recherches pratiques continues. Son cha
 
 Createca est un centre d’art-thérapie en activité, ce qui permet une **mise en situation pratique de l’élève art-thérapeute** dans des conditions réelles de travail. Toute la formation est **en présentiel**.
 
-Nous offrons donc une **formation qualifiante** qui vise à enseigner les techniques et connaissances propres à rendre le stagiaire opérationnel dans le métier d’art-thérapeute.
+Nous offrons donc une **formation qualifiante** qui vise à enseigner les techniques et connaissances propres à rendre l’élève art-thérapeute opérationnel dans le métier d’art-thérapeute.
 
 ## Conditions d’admission – Prérequis {#admission}
 
@@ -30,7 +30,7 @@ Consulter la page d’accueil pour connaître les dates limites d’inscription.
 
 ### Objectifs centrés sur l’élève art-thérapeute {#objectifs-eleve}
 
-- Développer la pratique artistique du stagiaire tant sur les plans technique, théorique et expérimental.
+- Développer la pratique artistique de l’élève art-thérapeute tant sur les plans technique, théorique et expérimental.
 - Suivre un cheminement art-thérapeutique dans l’objectif d’exploration personnelle.
 - Acquérir une méthode de travail pour utiliser les techniques artistiques dans un objectif de soin.
 - Acquérir des outils nécessaires dans la mise en place d’ateliers d’art-thérapie
@@ -57,7 +57,7 @@ Le contenu de **ce programme est envoyé sur demande**, en fonction du projet de
 
 L’élève art-thérapeute est pris en charge dans un groupe d’élèves restreint (**9 personnes maximum**), aussi bien dans la théorie que la pratique. La formation comporte **7 modules**. Chaque module dure une semaine, du lundi 14 h au vendredi 19 h, **soit pour chaque module : 23 heures de pratique et 12 heures de théorie. Un stage hors Createca est demandé (35 heures min).** Une journée est dédiée au mémoire (7 heures) et un stage intermédiaire de 2 jours (en juillet) est proposé à la session commençant en janvier.
 
-Un livret d’accueil est transmis au stagiaire en début de formation.
+Un livret d’accueil est transmis à l’élève art-thérapeute en début de formation.
 
 ## Durée {#duree}
 
