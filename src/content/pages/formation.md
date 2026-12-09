@@ -91,6 +91,21 @@ La validation effectuée par les formateurs donne lieu à **un certificat de for
 
 Pour toute inscription à la formation, un contrat de formation professionnelle (art. L. 920-13 du code du travail) doit être signé entre Createca et l’élève art-thérapeute. Ce contrat indique les conditions d’organisation de la formation (enseignement, validation, …) ainsi que les modalités de financement de la formation et des conditions d’absence ou d’interruption. Pour les élèves art-thérapeutes bénéficiant d’un financement par un organisme ou une entreprise, une convention est signée entre Createca et le financeur.
 
+### Financer votre formation {#financement}
+
+Createca est certifié Qualiopi pour ses actions de formation. Cette certification permet de solliciter des financements publics ou mutualisés, mais ne garantit pas une prise en charge : chaque financeur étudie le dossier selon le statut de la personne, son projet et ses propres critères.
+
+Selon votre situation, vous pouvez vous renseigner auprès de :
+
+- **Votre employeur ou votre OPCO**, dans le cadre du plan de développement des compétences. La prise en charge dépend notamment de la branche professionnelle, de ses priorités et de ses barèmes ; consultez les [informations du ministère sur les OPCO](https://travail-emploi.gouv.fr/les-operateurs-de-competences-opco).
+- **France Travail**, notamment par une aide individuelle à la formation (AIF) ou un dispositif régional, si votre projet est validé par votre conseiller. Les conditions sont détaillées sur la page [AIF de France Travail](https://www.francetravail.fr/candidat/en-formation/mes-aides-financieres/laide-individuelle-a-la-formatio.html).
+- **Le fonds d’assurance formation (FAF) correspondant à votre activité**, si vous êtes indépendant et remplissez les conditions de contribution et d’éligibilité. Le [site officiel Entreprendre.Service-Public.fr](https://entreprendre.service-public.gouv.fr/vosdroits/F31148) permet d’identifier le fonds concerné.
+- **L’Agefiph**, si des besoins liés à une situation de handicap nécessitent un financement ou un aménagement spécifique, sous réserve d’étude du dossier.
+
+Le **CPF** ne finance que les formations répondant à ses critères, notamment celles qui préparent à une certification active enregistrée au RNCP ou au Répertoire spécifique (RS), avec un organisme habilité et une offre publiée sur Mon Compte Formation. La certification Qualiopi seule ne rend pas une formation éligible : vérifiez que l’offre Createca y figure avant d’engager une démarche. Voir les [critères officiels d’éligibilité au CPF](https://of.moncompteformation.gouv.fr/aide/quelles-sont-les-formations-eligibles-au-compte-personnel-de-formation).
+
+Les accords doivent être obtenus auprès du financeur avant l’entrée en formation. Contactez-nous pour demander un devis et préparer les documents nécessaires à votre dossier.
+
 **Inscriptions ouvertes** : [createca@free.fr](mailto:createca@free.fr) ou au 06 14 93 10 42 / 06 13 15 86 15
 
 **Hébergement** à votre charge (Hôtels dans le quartier Mériadeck proche Caudéran / nombreux Airbnb, à demander par mail).
