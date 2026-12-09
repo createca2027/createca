@@ -93,18 +93,15 @@ Pour toute inscription à la formation, un contrat de formation professionnelle 
 
 ### Financer votre formation {#financement}
 
-Createca est certifié Qualiopi pour ses actions de formation. Cette certification permet de solliciter des financements publics ou mutualisés, mais ne garantit pas une prise en charge : chaque financeur étudie le dossier selon le statut de la personne, son projet et ses propres critères.
+Createca est certifié Qualiopi pour ses actions de formation. Selon votre situation, plusieurs solutions peuvent être étudiées :
 
-Selon votre situation, vous pouvez vous renseigner auprès de :
+- **Salariés** : sollicitez votre employeur ou votre [OPCO](https://travail-emploi.gouv.fr/les-operateurs-de-competences-opco), notamment dans le cadre du plan de développement des compétences.
+- **Demandeurs d’emploi** : rapprochez-vous de votre conseiller France Travail pour étudier une [Aide individuelle à la formation (AIF)](https://www.francetravail.fr/candidat/en-formation/mes-aides-financieres/laide-individuelle-a-la-formatio.html) ou un dispositif régional.
+- **Travailleurs indépendants** : renseignez-vous auprès du [fonds d’assurance formation (FAF) correspondant à votre activité](https://entreprendre.service-public.gouv.fr/vosdroits/F31148).
+- **Personnes en situation de handicap** : un accompagnement ou une aide de l’[Agefiph](https://www.agefiph.fr/centre-aide/se-former) peut être étudié pour faciliter l’accès à la formation et prévoir les aménagements nécessaires.
+- **CPF** : vous pouvez vérifier les possibilités sur [Mon Compte Formation](https://of.moncompteformation.gouv.fr/aide/quelles-sont-les-formations-eligibles-au-compte-personnel-de-formation), selon les certifications et les offres référencées.
 
-- **Votre employeur ou votre OPCO**, dans le cadre du plan de développement des compétences. La prise en charge dépend notamment de la branche professionnelle, de ses priorités et de ses barèmes ; consultez les [informations du ministère sur les OPCO](https://travail-emploi.gouv.fr/les-operateurs-de-competences-opco).
-- **France Travail**, notamment par une aide individuelle à la formation (AIF) ou un dispositif régional, si votre projet est validé par votre conseiller. Les conditions sont détaillées sur la page [AIF de France Travail](https://www.francetravail.fr/candidat/en-formation/mes-aides-financieres/laide-individuelle-a-la-formatio.html).
-- **Le fonds d’assurance formation (FAF) correspondant à votre activité**, si vous êtes indépendant et remplissez les conditions de contribution et d’éligibilité. Le [site officiel Entreprendre.Service-Public.fr](https://entreprendre.service-public.gouv.fr/vosdroits/F31148) permet d’identifier le fonds concerné.
-- **L’Agefiph**, si des besoins liés à une situation de handicap nécessitent un financement ou un aménagement spécifique, sous réserve d’étude du dossier.
-
-Le **CPF** ne finance que les formations répondant à ses critères, notamment celles qui préparent à une certification active enregistrée au RNCP ou au Répertoire spécifique (RS), avec un organisme habilité et une offre publiée sur Mon Compte Formation. La certification Qualiopi seule ne rend pas une formation éligible : vérifiez que l’offre Createca y figure avant d’engager une démarche. Voir les [critères officiels d’éligibilité au CPF](https://of.moncompteformation.gouv.fr/aide/quelles-sont-les-formations-eligibles-au-compte-personnel-de-formation).
-
-Les accords doivent être obtenus auprès du financeur avant l’entrée en formation. Contactez-nous pour demander un devis et préparer les documents nécessaires à votre dossier.
+Les dispositifs et démarches varient selon les financeurs. Contactez-nous pour obtenir un devis et les documents utiles à votre demande.
 
 **Inscriptions ouvertes** : [createca@free.fr](mailto:createca@free.fr) ou au 06 14 93 10 42 / 06 13 15 86 15
 
