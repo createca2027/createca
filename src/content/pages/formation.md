@@ -83,6 +83,10 @@ Il est demandé à l’élève art-thérapeute de **rédiger un mémoire à l’
 
 La validation effectuée par les formateurs donne lieu à **un certificat de formation en art-thérapie appliquée.**
 
+## Témoignage {#temoignage}
+
+> Cette année de formation a été dense. J'y ai à la fois appris, réfléchi, éprouvé et intégré des notions. J'ai été bousculée, j'ai dû me défaire de ce que je croyais savoir. Je me suis appuyée sur de nouvelles connaissances, des concepts rassurants. J'ai fait des rencontres vivantes et passionnantes. J'ai été bien entourée et constamment accompagnée dans mon parcours. Le dialogue constant entre la théorie et l'expérience a été extrêmement formateur et profondément transformateur. Au fil des sept modules, j'ai traversé quelque chose de l'ordre de la « révélation ». J'y ai trouvé la confirmation de mes intuitions et de mes convictions ainsi qu'un cadre pour les questionner, les penser et les affiner.
+
 ## Informations pratiques {#infos-pratiques}
 
 Pour toute inscription à la formation, un contrat de formation professionnelle (art. L. 920-13 du code du travail) doit être signé entre Createca et l’élève art-thérapeute. Ce contrat indique les conditions d’organisation de la formation (enseignement, validation, …) ainsi que les modalités de financement de la formation et des conditions d’absence ou d’interruption. Pour les élèves art-thérapeutes bénéficiant d’un financement par un organisme ou une entreprise, une convention est signée entre Createca et le financeur.
