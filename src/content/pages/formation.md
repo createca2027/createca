@@ -99,7 +99,6 @@ Createca est certifié Qualiopi pour ses actions de formation. Selon votre situa
 - **Demandeurs d’emploi** : rapprochez-vous de votre conseiller France Travail pour étudier une [Aide individuelle à la formation (AIF)](https://www.francetravail.fr/candidat/en-formation/mes-aides-financieres/laide-individuelle-a-la-formatio.html) ou un dispositif régional.
 - **Travailleurs indépendants** : renseignez-vous auprès du [fonds d’assurance formation (FAF) correspondant à votre activité](https://entreprendre.service-public.gouv.fr/vosdroits/F31148).
 - **Personnes en situation de handicap** : un accompagnement ou une aide de l’[Agefiph](https://www.agefiph.fr/centre-aide/se-former) peut être étudié pour faciliter l’accès à la formation et prévoir les aménagements nécessaires.
-- **CPF** : vous pouvez vérifier les possibilités sur [Mon Compte Formation](https://of.moncompteformation.gouv.fr/aide/quelles-sont-les-formations-eligibles-au-compte-personnel-de-formation), selon les certifications et les offres référencées.
 
 Les dispositifs et démarches varient selon les financeurs. Contactez-nous pour obtenir un devis et les documents utiles à votre demande.
 
