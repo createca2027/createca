@@ -31,13 +31,20 @@ const lieu = {
   address: { '@type': 'PostalAddress', streetAddress: '244 rue Pasteur', postalCode: site.adresse.cp, addressLocality: site.adresse.ville, addressCountry: 'FR' },
 };
 
+const createca = { '@type': 'Organization', name: 'Createca', url: site.url };
+
 const jsonLd: Record<string, unknown>[] = [];
 if (type === 'portes-ouvertes' && date) {
   jsonLd.push({
     '@context': 'https://schema.org', '@type': 'Event', name: titre, url, startDate: date,
-    ...(dateFin ? { endDate: dateFin } : {}),
+    // Sans dateFin, l'événement tient sur une journée
+    endDate: dateFin ?? date,
+    eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     location: lieu,
+    image: [new URL(image ? image.src.src : '/og-createca.jpg', site.url).href],
+    organizer: createca,
+    performer: createca,
     ...((actu.body ?? '').includes('Entrée libre') ? { isAccessibleForFree: true } : {}),
     description: description(actu),
   });
