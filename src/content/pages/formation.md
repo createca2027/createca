@@ -113,7 +113,7 @@ Les dispositifs et démarches varient selon les financeurs. Contactez-nous pour 
 
 <!-- img: accessibilite -->
 
-Le centre est de plain-pied, une allée en gravier et une rampe permettent l’accès à l’entrée avec facilité. Le local est équipé de toilettes handicapées, de siège adapté à la corpulence et/ou à la souffrance physique. Accessible aux personnes porteuses de handicap : ERP-S, attestation sur l’honneur.
+Le centre est de plain-pied, une allée en gravier et une rampe permettent l’accès à l’entrée avec facilité. Le local est équipé de toilettes handicapées, de siège adapté à la corpulence et/ou à la souffrance physique. Accessible aux personnes porteuses de handicap : ERP de 5e catégorie, attestation sur l’honneur.
 
 Si vous présentez un handicap visible ou non, vous avez la possibilité d’en faire part à Caroline Goinaud, référente handicap, lors de nos premiers échanges afin d’évaluer vos besoins en matière d’aménagement horaire, matériel et pédagogique.
 
