@@ -12,7 +12,7 @@ const cartesAVenir = await avecCorps(aVenir);
 const cartesPassees = await avecCorps(passees);
 ---
 <Base titre="Actualités et historique" description={`Portes ouvertes, rentrées, formation, expositions et certifications : les actualités de Createca, centre d’art-thérapie à Bordeaux, depuis ${annees.at(-1)}.`}>
-  <EnTetePage titre="Actualités" chapo="Portes ouvertes, rentrées des ateliers, sessions de formation, expositions de la galerie et certifications : la vie du centre, année après année."
+  <EnTetePage titre="Actualités" chapo="Portes ouvertes, rentrées des séances, sessions de formation, expositions de la galerie et certifications : la vie du centre, année après année."
     pigment="cadmium" icone="plume" />
 
   <section class="page py-12 lg:py-16" aria-labelledby="a-venir" data-a-venir>
@@ -28,7 +28,7 @@ const cartesPassees = await avecCorps(passees);
         ))}
       </div>
     )}
-    <p data-aucune-date hidden={cartesAVenir.length > 0} class="mt-6 max-w-[38rem]">Aucune date n’est annoncée pour le moment. Pour connaître les prochaines sessions et ateliers, <a href="/contact/" class="lien">écrivez au centre</a>.</p>
+    <p data-aucune-date hidden={cartesAVenir.length > 0} class="mt-6 max-w-[38rem]">Aucune date n’est annoncée pour le moment. Pour connaître les prochaines sessions et séances, <a href="/contact/" class="lien">écrivez au centre</a>.</p>
     <p class="mt-8 text-[1rem] text-muet">Createca est aussi sur Facebook : <a href={site.facebook} class="lien" rel="noopener">facebook.com/createca33</a>.</p>
   </section>
 

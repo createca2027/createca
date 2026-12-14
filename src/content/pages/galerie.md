@@ -15,12 +15,12 @@ Grâce aux expositions de peintures, nous cherchons donc à stimuler l’express
 
 - Les œuvres d’art « sensibilisent » les personnes au langage plastique. Il s’agit de stimulations passives. L’œuvre est seulement regardée et la transmission n’est pas dirigée par l’extérieur.
 - Des stimulations actives existent également :
-  - Par les analyses d’œuvres présentées aux participants des ateliers.
+  - Par les analyses d’œuvres présentées aux participants des séances.
   - Par le travail graphique des participants à partir des œuvres exposées.
 
-### 2. Une étape finale d’exposition pour les participants aux ateliers {#etape-finale}
+### 2. Une étape finale d’exposition pour les participants aux séances {#etape-finale}
 
-L’exposition fait partie intégrante du processus artistique. Il s’agit donc, au terme du travail d’art-thérapie, que la galerie puisse devenir un lieu d’exposition des productions finalisées des participants aux ateliers.
+L’exposition fait partie intégrante du processus artistique. Il s’agit donc, au terme du travail d’art-thérapie, que la galerie puisse devenir un lieu d’exposition des productions finalisées des participants aux séances.
 
 Créer une exposition peut amener, lorsqu’on y est préparé, aidé et soutenu, à des bénéfices psychologiques importants.
 
@@ -32,7 +32,7 @@ Elles aident à l’« apprentissage » et la structuration du langage plastiq
 
 Les objectifs par le biais de cette structuration du langage plastique, restent l’aide à la personne et non son apprentissage par mimétisme, qui enfermerait sa personnalité et l’expression de ses émotions et de son propre discours. La structuration permet au contraire de développer davantage la créativité.
 
-Le choix de présenter des œuvres « volontairement engagées sur les problématiques humaines » doit permettre justement la libération des participants aux ateliers, qui peuvent ainsi percevoir le lointain des limites de l’art et s’échapper progressivement d’un art contenu.
+Le choix de présenter des œuvres « volontairement engagées sur les problématiques humaines » doit permettre justement la libération des participants aux séances, qui peuvent ainsi percevoir le lointain des limites de l’art et s’échapper progressivement d’un art contenu.
 
 ## Différents degrés d’implication {#implication}
 
@@ -46,7 +46,7 @@ De plus, les expositions occasionnent une rencontre avec une expression plastiqu
 
 ## En pratique {#en-pratique}
 
-Au départ, la galerie fonctionnait en « itinérance » et intermittence (nous organisions des expositions, nous nous déplacions voir des expositions, utilisions des reproductions d’œuvres, …). Puis, nous avons mis en place la galerie dite du Chien, qui correspondait à notre concept idéal (un atelier côtoyant de près un espace exposition propice aux allers-retours introspection/regard extérieur et distancé). Certains participants aux ateliers d’art-thérapie ont pu monter leur exposition personnelle pour des bénéfices de prise de conscience toujours importants.
+Au départ, la galerie fonctionnait en « itinérance » et intermittence (nous organisions des expositions, nous nous déplacions voir des expositions, utilisions des reproductions d’œuvres, …). Puis, nous avons mis en place la galerie dite du Chien, qui correspondait à notre concept idéal (un atelier côtoyant de près un espace exposition propice aux allers-retours introspection/regard extérieur et distancé). Certains participants aux séances d’art-thérapie ont pu monter leur exposition personnelle pour des bénéfices de prise de conscience toujours importants.
 
 ## Des œuvres choisies {#oeuvres-choisies}
 
@@ -79,8 +79,8 @@ Nous appuyons nos analyses entre autres sur des méthodes validées d’Histoire
 
 Deux types d’analyses sont utiles dans le processus art-thérapeutique :
 
-- les analyses des œuvres des grands maîtres servant de stimulations premières aux participants des ateliers.
-- les analyses des productions des personnes, en regard de leur comportement dans l’atelier, sont toujours réalisées de manière « intime », et permettent une meilleure compréhension et réflexion sur l’expression des difficultés et des potentiels.
+- les analyses des œuvres des grands maîtres servant de stimulations premières aux participants des séances.
+- les analyses des productions des personnes, en regard de leur comportement dans la séance, sont toujours réalisées de manière « intime », et permettent une meilleure compréhension et réflexion sur l’expression des difficultés et des potentiels.
 
 Il s’agit d’**analyses objectives** pas seulement centrées sur l’interprétation des symboles. L’analyse objective est fondée sur la **méthode de lecture narrative**, qui amène sur une compréhension sémantique de la production.
 
@@ -107,7 +107,7 @@ La deuxième étape consiste à travailler, à l’atelier, à partir des dessin
 
 ## Exposer ses productions pour des bénéfices psychologiques {#exposer}
 
-Rappels sur le respect des œuvres des participants aux ateliers : (extraits du code déontologique des art-thérapeutes de la FFAT, Fédération Française des Art-Thérapeutes)
+Rappels sur le respect des œuvres des participants aux séances : (extraits du code déontologique des art-thérapeutes de la FFAT, Fédération Française des Art-Thérapeutes)
 
 - les œuvres produites par les personnes sont leur propriété.
 - l’art-thérapeute et la personne doivent s’entendre sur le lieu de conservation des œuvres, pendant et après la thérapie.

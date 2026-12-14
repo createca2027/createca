@@ -1,19 +1,19 @@
 ---
 title: Formation
-description: Formation qualifiante en art-thérapie appliquée : 7 modules en présentiel, 287 heures au centre, 9 personnes au plus. Certification Qualiopi.
+description: Formation qualifiante en art-thérapie appliquée, uniquement en présentiel : 361 heures dont 90 h de stage, 7 modules, 9 personnes au plus. Qualiopi.
 ---
 
 ## Présentation {#presentation}
 
 Cette formation répond à un besoin croissant de compétences concrètes en art-thérapie, pour les artistes, les enseignants en art, les professionnels de la santé, de l’éducation, du social et de l’animation.
 
-Il a pour objet de **former des intervenants en arts-plastiques dans un processus de soin** ou d’aide aux personnes malades, handicapées physiques ou mentales ou ayant des retards dans l’acquisition et le développement de leur personnalité par le biais des arts-plastiques.
+Elle a pour objet de **former des art-thérapeutes en arts plastiques auprès des personnes malades**, dans un processus de soin ou d’aide aux personnes malades, handicapées physiques ou mentales ou ayant des retards dans l’acquisition et le développement de leur personnalité par le biais des arts-plastiques.
 
 Il est le résultat de réflexions et de recherches pratiques continues. Son champ d’investigation concerne les arts-plastiques et la communication artistique dans un objectif de soin.
 
-Forte de **22 ans d’expérience**, la formation Createca associe la rencontre de patients au sein de notre centre d’art-thérapie à des apports théoriques et des temps d’élaboration. Les élèves art-thérapeutes peuvent ainsi mettre leur expérience en perspective et construire leur pratique dans des conditions réelles. Toute la formation est **en présentiel**.
+Forte de **22 ans d’expérience**, la formation Createca associe la rencontre de patients au sein de notre centre d’art-thérapie à des apports théoriques et des temps d’élaboration. Les élèves art-thérapeutes peuvent ainsi mettre leur expérience en perspective et construire leur pratique dans des conditions réelles. **L’atout de Createca : l’immersion auprès des patients.** Toute la formation se déroule **uniquement en présentiel**.
 
-Nous offrons donc une **formation qualifiante** qui vise à enseigner les techniques et connaissances propres à rendre l’élève art-thérapeute opérationnel dans le métier d’art-thérapeute.
+Nous offrons donc une **formation qualifiante** : à l’issue de la formation pratique et théorique, vous êtes apte à **exercer le métier d’art-thérapeute**.
 
 ## Conditions d’admission – Prérequis {#admission}
 
@@ -33,35 +33,36 @@ Consulter la page d’accueil pour connaître les dates limites d’inscription.
 - Développer la pratique artistique de l’élève art-thérapeute tant sur les plans technique, théorique et expérimental.
 - Suivre un cheminement art-thérapeutique dans l’objectif d’exploration personnelle.
 - Acquérir une méthode de travail pour utiliser les techniques artistiques dans un objectif de soin.
-- Acquérir des outils nécessaires dans la mise en place d’ateliers d’art-thérapie
+- Acquérir des outils nécessaires dans la mise en place de séances d’art-thérapie
 
-### Objectifs centrés sur les publics des ateliers d’art-thérapie {#objectifs-publics}
+### Objectifs centrés sur les publics des séances d’art-thérapie {#objectifs-publics}
 
 - Savoir créer les conditions de la découverte des différentes activités manuelles et expressives.
 - Développer la réflexion sur les méthodes d’animation artistique auprès des différents publics concernés.
 - Apprendre à repérer les difficultés des personnes dans l’activité artistique.
 - Savoir adapter les animations en fonction des capacités et des besoins des personnes participantes.
-- Être capable d’animer un atelier d’art-thérapie dans le sens des objectifs poursuivis par l’équipe de soin / d’animation / d’éducation
+- Être en capacité de mener des séances d’art-thérapie dans le sens des objectifs poursuivis par l’équipe de soin / d’animation / d’éducation
 
 ## Programme pédagogique {#programme}
 
 Le contenu de **ce programme est envoyé sur demande**, en fonction du projet de formation de l’élève art-thérapeute. **Les tarifs sont communiqués avec le programme**.
 
-## Les formateurs et personnels Createca {#formateurs}
+## Les formateurs et intervenants Createca {#formateurs}
 
 - Caroline GOINAUD, art-thérapeute diplômée de la Faculté de Médecine de Tours et historienne de l’art diplômée de Bordeaux III, directrice administrative, référente handicap et formatrice.
 - Jean-Louis RICAUD, art-thérapeute Createca, sculpteur-peintre, directeur pédagogique et formateur.
 - Emmanuelle TARTAS, art-thérapeute Createca, formatrice.
+- Intervention de psychanalystes.
 
 ## Organisation de la formation {#organisation}
 
-L’élève art-thérapeute est pris en charge dans un groupe d’élèves restreint (**9 personnes maximum**), aussi bien dans la théorie que la pratique. La formation comporte **7 modules**. Chaque module dure une semaine, du lundi 14 h au vendredi 19 h, **soit pour chaque module : 23 heures de pratique et 12 heures de théorie. Un stage hors Createca est demandé (35 heures min).** Une journée est dédiée au mémoire (7 heures) et un stage intermédiaire de 2 jours (en juillet) est proposé à la session commençant en janvier.
+L’élève art-thérapeute est pris en charge dans un groupe d’élèves restreint (**9 personnes maximum**), aussi bien dans la théorie que la pratique. La formation comporte **7 modules**. Chaque module dure une semaine, du lundi 14 h au vendredi 19 h, **soit pour chaque module : 23 heures de pratique et 12 heures de théorie. Des stages en dehors de Createca sont demandés (90 heures minimum).** Une journée est dédiée au mémoire (7 heures). Un séminaire de 2 jours (en juillet) est également proposé à la session commençant en janvier, ainsi que 5 heures de supervision par les formateurs.
 
 Un livret d’accueil est transmis à l’élève art-thérapeute en début de formation.
 
 ## Durée {#duree}
 
-La formation comprend **287 heures au centre Createca.**
+La formation comprend **361 heures, dont 90 heures de stage.**
 
 ## Calendrier de la prochaine session {#calendrier}
 
@@ -69,11 +70,11 @@ La formation comprend **287 heures au centre Createca.**
 
 ## Horaires {#horaires}
 
-L’emploi du temps est communiqué en début de formation selon l’organisation des ateliers mis en place. Les horaires de travail sont susceptibles d’être en dehors des horaires de bureau (le soir par exemple). La ponctualité est de rigueur.
+L’emploi du temps est communiqué en début de formation selon l’organisation des séances mises en place. Les horaires de travail sont susceptibles d’être en dehors des horaires de bureau (le soir par exemple). La ponctualité est de rigueur.
 
 ## Règlement {#reglement}
 
-L’élève art-thérapeute doit impérativement **respecter les règles de fonctionnement et de déontologies propres à Createca**, notamment en termes de confidentialité des informations observées lors des ateliers pratiques. Ces règles font l’objet d’une lecture et signature dès le début de formation.
+L’élève art-thérapeute doit impérativement **respecter les règles de fonctionnement et de déontologies propres à Createca**, notamment en termes de confidentialité des informations observées lors des séances pratiques. Ces règles font l’objet d’une lecture et signature dès le début de formation.
 
 ## Validation {#validation}
 
@@ -110,9 +111,11 @@ Les dispositifs et démarches varient selon les financeurs. Contactez-nous pour 
 
 ## Accessibilité {#accessibilite}
 
-Le centre est de plain-pied, une allée en gravier et une rampe permettent l’accès à l’entrée avec facilité. Le local est équipé de toilettes handicapées, de siège adapté à la corpulence et/ou à la souffrance physique.
+<!-- img: accessibilite -->
 
-Si vous présentez un handicap visible ou non, vous avez la possibilité de nous en faire part lors de nos premiers échanges afin d’évaluer vos besoins en matière d’aménagement horaire, matériel et pédagogique.
+Le centre est de plain-pied, une allée en gravier et une rampe permettent l’accès à l’entrée avec facilité. Le local est équipé de toilettes handicapées, de siège adapté à la corpulence et/ou à la souffrance physique. Accessible aux personnes porteuses de handicap : ERP-S, attestation sur l’honneur.
+
+Si vous présentez un handicap visible ou non, vous avez la possibilité d’en faire part à Caroline Goinaud, référente handicap, lors de nos premiers échanges afin d’évaluer vos besoins en matière d’aménagement horaire, matériel et pédagogique.
 
 ## Createca, c’est : {#chiffres}
 

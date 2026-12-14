@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import EnTetePage from '../components/EnTetePage.astro';
 import { plan } from '../data/site';
 ---
-<Base titre="Plan du site" description="Toutes les pages du site de Createca, centre d’art-thérapie à Bordeaux : actualités, raisons, actions, public, fondateurs, galerie, ateliers, contact.">
+<Base titre="Plan du site" description="Toutes les pages du site de Createca, centre d’art-thérapie à Bordeaux : actualités, raisons, actions, public, fondateurs, galerie, séances, contact.">
   <EnTetePage titre="Plan du site" pigment="ocre" dessin="embleme-ovale" />
   <nav aria-label="Plan du site" class="page grid gap-x-10 gap-y-12 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:py-16">
     {plan.map((groupe) => (

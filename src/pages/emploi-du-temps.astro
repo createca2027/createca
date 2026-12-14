@@ -12,13 +12,13 @@ const teinte: Record<Activite, string> = {
   libre: 'bg-cadmium/25 border-cadmium',
 };
 const legende = [
-  { cle: 'jlr', texte: 'Séances individuelles avec Jean-Louis Ricaud' },
-  { cle: 'cg', texte: 'Séances individuelles avec Caroline Goinaud' },
-  { cle: 'dev-perso', texte: 'Ateliers : développement personnel adultes, d’artistes, libre' },
+  { cle: 'jlr', texte: 'Séances individuelles enfants et ados avec Jean-Louis Ricaud' },
+  { cle: 'cg', texte: 'Séances individuelles enfants et ados avec Caroline Goinaud, référente handicap' },
+  { cle: 'dev-perso', texte: 'Séances de groupe : développement personnel adultes, d’artistes, libre' },
   { cle: 'groupe-ext', texte: 'Séances de groupe en structure extérieure' },
 ] as const;
 ---
-<Base titre="Emploi du temps des ateliers" description="Les créneaux de la semaine à Createca : séances individuelles, atelier développement personnel, atelier d’artistes, atelier libre, groupes en structure.">
+<Base titre="Emploi du temps des séances" description="Les créneaux de la semaine à Createca : séances individuelles enfants et ados, séance développement personnel, séance d’artistes, séance libre, groupes en structure.">
   <EnTetePage titre="Emploi du temps" chapo="Les créneaux de la semaine, du lundi au samedi. Pour les horaires de l’année en cours ou un entretien personnalisé, appelez le centre." pigment="cobalt" icone="palette" />
   <div class="page py-12 lg:py-16">
     <ul class="flex flex-wrap gap-x-8 gap-y-3 text-[1rem]" aria-label="Légende">

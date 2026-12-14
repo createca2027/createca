@@ -6,10 +6,11 @@ import { formation, site } from '../../data/site';
 const calendrier = `<ol class="calendrier">${formation.calendrier
   .map((c) => `<li><span class="calendrier-libelle">${c.libelle}</span><span>${c.dates}</span></li>`)
   .join('')}</ol>`;
-const page = lirePage('formation', { calendrier });
+const accessibilite = `<p class="flex items-center gap-4"><img src="/logo-handicap.gif" alt="" width="600" height="600" class="size-20 shrink-0 object-contain" loading="lazy" decoding="async" /><strong>Centre accessible aux personnes porteuses de handicap</strong></p>`;
+const page = lirePage('formation', { calendrier, accessibilite });
 ---
 <PageTexte page={page} titre="Formation en art-thérapie appliquée" titreSeo="Formation en art-thérapie appliquée, Bordeaux"
-  chapo={`Une formation de ${formation.heures} heures en ${formation.modules} modules, en petit groupe de ${formation.groupeMax} personnes au plus, au centre Createca de Bordeaux-Caudéran. Prochaine session : ${formation.prochaineSession}.`}
+  chapo={`Une formation de ${formation.heures} heures, dont ${formation.stage} heures de stage, en ${formation.modules} modules, uniquement en présentiel, en petit groupe de ${formation.groupeMax} personnes au plus, au centre Createca de Bordeaux-Caudéran. Prochaine session : ${formation.prochaineSession}.`}
   pigment="cobalt" icone="livre" filAriane={[{ titre: 'Actions', href: '/actions/' }]}>
   <Fragment slot="avant">
     <div class="page pt-8">
@@ -24,7 +25,7 @@ const page = lirePage('formation', { calendrier });
     <div class="lavis-bande mt-8">
       <div class="page grid gap-8 py-10 md:grid-cols-12 md:items-center">
         <dl class="grid grid-cols-2 gap-x-8 gap-y-5 sm:grid-cols-4 md:col-span-8">
-          <div><dt class="text-[0.95rem] text-muet">Durée</dt><dd class="font-titre text-titre-4 font-semibold text-encre">{formation.heures} heures</dd></div>
+          <div><dt class="text-[0.95rem] text-muet">Durée</dt><dd class="font-titre text-titre-4 font-semibold text-encre">{formation.heures} heures</dd><dd class="text-[0.95rem] text-graphite">dont {formation.stage} h de stage</dd></div>
           <div><dt class="text-[0.95rem] text-muet">Organisation</dt><dd class="font-titre text-titre-4 font-semibold text-encre">{formation.modules} modules</dd></div>
           <div><dt class="text-[0.95rem] text-muet">Groupe</dt><dd class="font-titre text-titre-4 font-semibold text-encre">{formation.groupeMax} au plus</dd></div>
           <div><dt class="text-[0.95rem] text-muet">Inscriptions</dt><dd class="font-titre text-titre-4 font-semibold text-encre">jusqu’au {formation.dateLimiteTexte}</dd></div>

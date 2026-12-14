@@ -8,7 +8,7 @@ import facade from '../../assets/photos/ancien/facade-rue-pasteur.jpg';
 // Objets proposés ; ?objet=<clé> présélectionne l'option (liens des pages Ateliers, Formation…)
 const objets = [
   { cle: 'premier-entretien', libelle: 'Demander un premier entretien' },
-  { cle: 'ateliers', libelle: 'Les ateliers (inscription, horaires, tarifs)' },
+  { cle: 'ateliers', libelle: 'Les séances (inscription, horaires, tarifs)' },
   { cle: 'formation', libelle: 'La formation en art-thérapie appliquée' },
   { cle: 'partenariat', libelle: 'Une intervention dans ma structure' },
   { cle: 'galerie', libelle: 'La galerie et les expositions' },
@@ -16,7 +16,7 @@ const objets = [
 ];
 ---
 <Base titre="Contact et accès" description={`Écrire à Createca, appeler le centre ou venir au ${site.adresse.rue}, ${site.adresse.cp} ${site.adresse.ville}-${site.adresse.quartier}. Réponse par e-mail à l’adresse que vous indiquez.`}>
-  <EnTetePage titre="Contact" chapo="Une question sur les ateliers, la formation ou un premier entretien : écrivez-nous ou appelez le centre." pigment="ocre" icone="plume" />
+  <EnTetePage titre="Contact" chapo="Une question sur les séances, la formation ou un premier entretien : écrivez-nous ou appelez le centre." pigment="ocre" icone="plume" />
   <div class="page grid gap-x-14 gap-y-14 py-12 lg:grid-cols-12 lg:py-16">
     <section id="formulaire" aria-labelledby="formulaire-titre" class="scroll-mt-24 lg:col-span-7">
       <h2 id="formulaire-titre" class="text-titre-3">Nous laisser un message</h2>
@@ -74,13 +74,13 @@ const objets = [
       </address>
       <div class="mt-8 flex items-center gap-4 rounded-xl border border-ligne bg-papier p-4">
         <img src="/logo-handicap.gif" alt="" width="600" height="600" class="size-24 shrink-0 object-contain" loading="lazy" decoding="async" />
-        <p class="font-medium text-encre">Accessibilité aux personnes porteuses de handicaps</p>
+        <p class="font-medium text-encre">Accessible aux personnes porteuses de handicap<span class="mt-1 block font-normal text-graphite">ERP-S, attestation sur l’honneur. Référente handicap : Caroline Goinaud.</span></p>
       </div>
       <div class="mt-8 flex flex-wrap items-end gap-6">
         <Tirage src={facade} alt="La façade du centre Createca, rue Pasteur à Bordeaux" legende="Le centre, rue Pasteur" incline={-2} ruban />
         <a href={carteUrl} class="bouton bouton-trait" rel="noopener">Voir le plan d’accès</a>
       </div>
-      <p class="mt-10 text-[0.95rem] text-muet">N° SIRET {site.legal.siret}, code NAF {site.legal.naf}, déclaration d’activité n° {site.legal.activite}.</p>
+      <p class="mt-10 text-[0.95rem] text-muet">Organisme de formation certifié Qualiopi n° {site.qualiopi.numero}. N° SIRET {site.legal.siret}, code NAF {site.legal.naf}, déclaration d’activité n° {site.legal.activite}.</p>
     </aside>
   </div>
 </Base>

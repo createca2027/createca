@@ -45,7 +45,7 @@ La méthode consiste à mettre en place plusieurs actions :
 La communication artistique :
 
 - S’établit obligatoirement entre deux personnes au minimum.
-- Ne passe pas forcément par le langage verbal. Le verbal est un moyen supplémentaire, qui permet d’appuyer sur tout ce que vivent, ressentent et pensent les protagonistes dans l’atelier.
+- Ne passe pas forcément par le langage verbal. Le verbal est un moyen supplémentaire, qui permet d’appuyer sur tout ce que vivent, ressentent et pensent les protagonistes dans la séance.
 - Entraîne le sentiment d’appartenance (contraire à l’isolement et la solitude), le sentiment d’être compris et « entendu » (reçu) et celui d’avoir un interlocuteur privilégié.
 - Permet d’établir un lien de confiance, essentiel en thérapie.
 - Fait autant appel à la sensorialité qu’à l’analyse.
@@ -68,7 +68,7 @@ Ces deux techniques sont utilisées avec prédilection car :
 - nous en avons une connaissance théorique et pédagogique.
 - nous en connaissons la plupart des potentialités et des limites, de leur archaïsme à leur développement.
 - nous savons les difficultés à les pratiquer pour un débutant et les moyens de dépasser ces dernières.
-- nous avons une expérience d’ateliers et de cours auprès de publics variés.
+- nous avons une expérience de séances et de cours auprès de publics variés.
 
 La compétence fondamentale de l’art-thérapeute est la connaissance approfondie d’une technique artistique sur les plans théoriques, pratiques et pédagogiques.
 
